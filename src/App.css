@@ -1,0 +1,108 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #d8dbde;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+/* Header */
+header {
+  text-align: center;
+  background: #e445e7;
+  color: white;
+  padding: 35px;
+}
+
+header h1 {
+  margin: 0 0 10px;
+}
+
+/* Course List */
+.course-list {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  padding: 50px 30px;
+}
+
+/* Course Card */
+.course-card {
+  width: 280px;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px #ccc;
+
+  /* Entry animation */
+  animation: zoomIn 0.8s ease forwards;
+
+  /* Smooth animation */
+  transition: all 0.4s ease;
+}
+
+/* Different hover animation */
+.course-card:hover {
+  transform: rotate(2deg) scale(1.05);
+  box-shadow: 0 15px 30px #f19c9c;
+}
+
+/* Course title */
+.course-card h2 {
+  color: #f8320a;
+  margin-top: 0;
+}
+
+/* Text */
+.course-card p {
+  margin: 12px 0;
+}
+
+/* Button */
+.course-card button {
+  border: none;
+  background: #a606c6;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Button animation */
+.course-card button:hover {
+  transform: scale(1.1);
+  letter-spacing: 1px;
+}
+
+/* Entry animation */
+@keyframes zoomIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+
+  70% {
+    transform: scale(1.08);
+  }
+
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background: #e65d98;
+  color: white;
+  padding: 20px;
+}
